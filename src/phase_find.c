@@ -4,9 +4,9 @@
 #include <string.h>
 #include <errno.h>
 
-
 #include <pfind-options.h>
 #include <io500-phase.h>
+#include "phase_find.h"
 
 typedef struct{
   char * ext_find;
