@@ -1,0 +1,42 @@
+ 22-08-2025 23:34:09:726 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:09:727 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:34:09:908 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:09:908 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:34:11:446 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:11:446 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:34:13:965 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:13:965 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:34:15:443 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:15:444 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:34:19:62 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:19:62 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:34:19:667 [pid=2584641 tid=2584641] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:34:19:667 [pid=2584641 tid=2584641] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:39:134 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:39:134 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:39:135 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:39:135 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:39:270 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:39:270 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:39:270 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:39:270 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:40:781 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:40:781 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:40:781 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:40:782 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:42:916 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:42:916 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:42:916 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:42:916 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:44:237 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:44:237 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:44:237 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:44:237 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:48:326 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:48:326 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:48:326 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:48:326 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:48:688 [pid=28350 tid=28350] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:48:688 [pid=28668 tid=28668] ERROR  cufio_core:919 cuInit Failed, error CUDA_ERROR_NO_DEVICE
+ 22-08-2025 23:35:48:688 [pid=28350 tid=28350] ERROR  cufio_core:1038 cuFile initialization failed
+ 22-08-2025 23:35:48:688 [pid=28668 tid=28668] ERROR  cufio_core:1038 cuFile initialization failed
