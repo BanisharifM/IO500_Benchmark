@@ -144,3 +144,771 @@
 
  22-08-2025 23:53:19:945 [pid=3524732 tid=3524732] ERROR  cufio_core:898 missing cuda symbols while dynamic loading
  22-08-2025 23:53:19:945 [pid=3524732 tid=3524732] ERROR  cufio_core:1038 cuFile initialization failed
+ 23-08-2025 19:46:38:215 [pid=2560471 tid=2560471] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560475 tid=2560475] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560477 tid=2560477] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560473 tid=2560473] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560478 tid=2560478] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560472 tid=2560472] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560474 tid=2560474] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:215 [pid=2560476 tid=2560476] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:295 [pid=2560471 tid=2560471] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:295 [pid=2560475 tid=2560475] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:295 [pid=2560477 tid=2560477] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:295 [pid=2560473 tid=2560473] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:296 [pid=2560478 tid=2560478] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:296 [pid=2560472 tid=2560472] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:296 [pid=2560474 tid=2560474] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:296 [pid=2560476 tid=2560476] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:296 [pid=2560471 tid=2560471] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560475 tid=2560475] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560477 tid=2560477] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560473 tid=2560473] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560478 tid=2560478] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560472 tid=2560472] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560474 tid=2560474] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:296 [pid=2560476 tid=2560476] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:560 [pid=2560475 tid=2560475] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:560 [pid=2560477 tid=2560477] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:560 [pid=2560475 tid=2560475] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:560 [pid=2560477 tid=2560477] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:560 [pid=2560475 tid=2560475] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:560 [pid=2560477 tid=2560477] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:560 [pid=2560473 tid=2560473] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:560 [pid=2560473 tid=2560473] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:560 [pid=2560473 tid=2560473] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:560 [pid=2560472 tid=2560472] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:560 [pid=2560472 tid=2560472] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:560 [pid=2560472 tid=2560472] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:560 [pid=2560478 tid=2560478] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:561 [pid=2560478 tid=2560478] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:561 [pid=2560478 tid=2560478] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:561 [pid=2560474 tid=2560474] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:561 [pid=2560474 tid=2560474] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:561 [pid=2560474 tid=2560474] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:561 [pid=2560476 tid=2560476] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:561 [pid=2560476 tid=2560476] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:561 [pid=2560476 tid=2560476] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:38:561 [pid=2560471 tid=2560471] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:38:561 [pid=2560471 tid=2560471] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:38:561 [pid=2560471 tid=2560471] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:908 [pid=2560471 tid=2560471] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:908 [pid=2560471 tid=2560471] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:908 [pid=2560471 tid=2560471] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:909 [pid=2560475 tid=2560475] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:909 [pid=2560475 tid=2560475] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:909 [pid=2560475 tid=2560475] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:909 [pid=2560477 tid=2560477] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:909 [pid=2560477 tid=2560477] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:909 [pid=2560477 tid=2560477] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:909 [pid=2560478 tid=2560478] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:909 [pid=2560478 tid=2560478] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:909 [pid=2560478 tid=2560478] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:919 [pid=2560473 tid=2560473] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:919 [pid=2560473 tid=2560473] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:919 [pid=2560473 tid=2560473] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:930 [pid=2560472 tid=2560472] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:930 [pid=2560472 tid=2560472] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:930 [pid=2560472 tid=2560472] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:930 [pid=2560476 tid=2560476] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:930 [pid=2560476 tid=2560476] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:930 [pid=2560476 tid=2560476] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:46:41:930 [pid=2560474 tid=2560474] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:46:41:930 [pid=2560474 tid=2560474] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:46:41:930 [pid=2560474 tid=2560474] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:858 [pid=2563143 tid=2563143] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:858 [pid=2563147 tid=2563147] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:858 [pid=2563149 tid=2563149] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:858 [pid=2563146 tid=2563146] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:858 [pid=2563148 tid=2563148] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:858 [pid=2563145 tid=2563145] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:859 [pid=2563143 tid=2563143] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:859 [pid=2563147 tid=2563147] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:859 [pid=2563149 tid=2563149] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:859 [pid=2563146 tid=2563146] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:859 [pid=2563144 tid=2563144] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:859 [pid=2563150 tid=2563150] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:860 [pid=2563148 tid=2563148] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:860 [pid=2563145 tid=2563145] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:860 [pid=2563143 tid=2563143] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563147 tid=2563147] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563149 tid=2563149] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563146 tid=2563146] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563144 tid=2563144] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:860 [pid=2563150 tid=2563150] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:860 [pid=2563148 tid=2563148] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563145 tid=2563145] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563144 tid=2563144] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:860 [pid=2563150 tid=2563150] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:973 [pid=2563148 tid=2563148] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:973 [pid=2563148 tid=2563148] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:973 [pid=2563148 tid=2563148] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:973 [pid=2563150 tid=2563150] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:973 [pid=2563150 tid=2563150] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:973 [pid=2563150 tid=2563150] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:973 [pid=2563144 tid=2563144] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:973 [pid=2563144 tid=2563144] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:973 [pid=2563144 tid=2563144] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:974 [pid=2563146 tid=2563146] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:974 [pid=2563146 tid=2563146] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:974 [pid=2563146 tid=2563146] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:974 [pid=2563143 tid=2563143] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:974 [pid=2563143 tid=2563143] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:974 [pid=2563143 tid=2563143] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:974 [pid=2563147 tid=2563147] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:974 [pid=2563147 tid=2563147] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:974 [pid=2563147 tid=2563147] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:974 [pid=2563149 tid=2563149] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:974 [pid=2563149 tid=2563149] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:974 [pid=2563149 tid=2563149] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:30:974 [pid=2563145 tid=2563145] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:30:975 [pid=2563145 tid=2563145] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:30:975 [pid=2563145 tid=2563145] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:843 [pid=2563147 tid=2563147] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:843 [pid=2563147 tid=2563147] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:843 [pid=2563147 tid=2563147] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:843 [pid=2563143 tid=2563143] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:843 [pid=2563143 tid=2563143] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:843 [pid=2563143 tid=2563143] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:854 [pid=2563145 tid=2563145] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:854 [pid=2563145 tid=2563145] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:854 [pid=2563145 tid=2563145] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:855 [pid=2563149 tid=2563149] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:855 [pid=2563149 tid=2563149] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:855 [pid=2563149 tid=2563149] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:855 [pid=2563144 tid=2563144] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:856 [pid=2563144 tid=2563144] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:856 [pid=2563150 tid=2563150] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:856 [pid=2563144 tid=2563144] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:856 [pid=2563150 tid=2563150] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:856 [pid=2563150 tid=2563150] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:874 [pid=2563146 tid=2563146] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:874 [pid=2563146 tid=2563146] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:874 [pid=2563146 tid=2563146] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:51:34:875 [pid=2563148 tid=2563148] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:51:34:875 [pid=2563148 tid=2563148] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:51:34:875 [pid=2563148 tid=2563148] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:125 [pid=2564964 tid=2564964] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564958 tid=2564958] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564962 tid=2564962] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564960 tid=2564960] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564965 tid=2564965] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564961 tid=2564961] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564963 tid=2564963] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:125 [pid=2564959 tid=2564959] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:134 [pid=2564964 tid=2564964] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564958 tid=2564958] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564962 tid=2564962] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564960 tid=2564960] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564965 tid=2564965] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564961 tid=2564961] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564963 tid=2564963] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564959 tid=2564959] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:134 [pid=2564964 tid=2564964] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:134 [pid=2564958 tid=2564958] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:134 [pid=2564962 tid=2564962] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:134 [pid=2564960 tid=2564960] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:134 [pid=2564965 tid=2564965] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:135 [pid=2564961 tid=2564961] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:135 [pid=2564963 tid=2564963] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:135 [pid=2564959 tid=2564959] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:176 [pid=2564962 tid=2564962] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:176 [pid=2564962 tid=2564962] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:176 [pid=2564962 tid=2564962] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:176 [pid=2564960 tid=2564960] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:176 [pid=2564960 tid=2564960] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:176 [pid=2564960 tid=2564960] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:184 [pid=2564958 tid=2564958] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:184 [pid=2564958 tid=2564958] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:184 [pid=2564958 tid=2564958] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:184 [pid=2564959 tid=2564959] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:184 [pid=2564959 tid=2564959] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:184 [pid=2564959 tid=2564959] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:184 [pid=2564964 tid=2564964] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:184 [pid=2564964 tid=2564964] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:184 [pid=2564964 tid=2564964] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:184 [pid=2564965 tid=2564965] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:184 [pid=2564965 tid=2564965] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:185 [pid=2564965 tid=2564965] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:185 [pid=2564961 tid=2564961] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:185 [pid=2564961 tid=2564961] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:185 [pid=2564961 tid=2564961] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:54:185 [pid=2564963 tid=2564963] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:54:185 [pid=2564963 tid=2564963] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:54:185 [pid=2564963 tid=2564963] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:378 [pid=2564963 tid=2564963] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:378 [pid=2564961 tid=2564961] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:378 [pid=2564958 tid=2564958] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:378 [pid=2564964 tid=2564964] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:378 [pid=2564963 tid=2564963] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:378 [pid=2564961 tid=2564961] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:378 [pid=2564960 tid=2564960] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:378 [pid=2564965 tid=2564965] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:378 [pid=2564959 tid=2564959] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:379 [pid=2564958 tid=2564958] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:379 [pid=2564962 tid=2564962] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 19:54:59:379 [pid=2564964 tid=2564964] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:379 [pid=2564963 tid=2564963] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564961 tid=2564961] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564960 tid=2564960] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:379 [pid=2564965 tid=2564965] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:379 [pid=2564959 tid=2564959] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:379 [pid=2564958 tid=2564958] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564962 tid=2564962] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 19:54:59:379 [pid=2564964 tid=2564964] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564960 tid=2564960] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564965 tid=2564965] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564959 tid=2564959] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 19:54:59:379 [pid=2564962 tid=2564962] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:172 [pid=2570071 tid=2570071] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:172 [pid=2570075 tid=2570075] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:172 [pid=2570077 tid=2570077] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:173 [pid=2570076 tid=2570076] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:173 [pid=2570072 tid=2570072] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:173 [pid=2570078 tid=2570078] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:173 [pid=2570074 tid=2570074] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:173 [pid=2570073 tid=2570073] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:184 [pid=2570071 tid=2570071] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570075 tid=2570075] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570077 tid=2570077] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570076 tid=2570076] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570072 tid=2570072] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570078 tid=2570078] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570074 tid=2570074] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570073 tid=2570073] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:184 [pid=2570071 tid=2570071] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:184 [pid=2570075 tid=2570075] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:184 [pid=2570077 tid=2570077] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:184 [pid=2570076 tid=2570076] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:184 [pid=2570072 tid=2570072] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:185 [pid=2570078 tid=2570078] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:185 [pid=2570074 tid=2570074] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:185 [pid=2570073 tid=2570073] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:464 [pid=2570072 tid=2570072] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:464 [pid=2570072 tid=2570072] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:464 [pid=2570072 tid=2570072] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:465 [pid=2570074 tid=2570074] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:465 [pid=2570074 tid=2570074] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:465 [pid=2570074 tid=2570074] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:465 [pid=2570078 tid=2570078] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:465 [pid=2570078 tid=2570078] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:465 [pid=2570078 tid=2570078] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:465 [pid=2570071 tid=2570071] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:465 [pid=2570071 tid=2570071] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:465 [pid=2570071 tid=2570071] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:465 [pid=2570075 tid=2570075] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:465 [pid=2570075 tid=2570075] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:465 [pid=2570075 tid=2570075] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:471 [pid=2570073 tid=2570073] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:471 [pid=2570073 tid=2570073] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:471 [pid=2570073 tid=2570073] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:475 [pid=2570077 tid=2570077] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:475 [pid=2570077 tid=2570077] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:475 [pid=2570077 tid=2570077] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:38:476 [pid=2570076 tid=2570076] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:38:476 [pid=2570076 tid=2570076] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:38:476 [pid=2570076 tid=2570076] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:80 [pid=2570071 tid=2570071] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:80 [pid=2570071 tid=2570071] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:80 [pid=2570071 tid=2570071] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:80 [pid=2570072 tid=2570072] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:80 [pid=2570072 tid=2570072] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:80 [pid=2570072 tid=2570072] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:81 [pid=2570073 tid=2570073] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:81 [pid=2570073 tid=2570073] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:81 [pid=2570073 tid=2570073] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:81 [pid=2570077 tid=2570077] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:81 [pid=2570077 tid=2570077] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:81 [pid=2570077 tid=2570077] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:87 [pid=2570076 tid=2570076] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:88 [pid=2570076 tid=2570076] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:88 [pid=2570076 tid=2570076] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:88 [pid=2570075 tid=2570075] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:88 [pid=2570075 tid=2570075] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:88 [pid=2570075 tid=2570075] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:88 [pid=2570078 tid=2570078] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:88 [pid=2570078 tid=2570078] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:88 [pid=2570078 tid=2570078] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:04:43:88 [pid=2570074 tid=2570074] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:04:43:88 [pid=2570074 tid=2570074] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:04:43:88 [pid=2570074 tid=2570074] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:684 [pid=2571328 tid=2571328] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:684 [pid=2571330 tid=2571330] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571334 tid=2571334] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571331 tid=2571331] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571329 tid=2571329] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571335 tid=2571335] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571333 tid=2571333] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571332 tid=2571332] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:685 [pid=2571328 tid=2571328] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:685 [pid=2571330 tid=2571330] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:685 [pid=2571334 tid=2571334] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:685 [pid=2571331 tid=2571331] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:686 [pid=2571329 tid=2571329] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:686 [pid=2571335 tid=2571335] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:686 [pid=2571333 tid=2571333] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:686 [pid=2571332 tid=2571332] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:686 [pid=2571328 tid=2571328] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571330 tid=2571330] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571334 tid=2571334] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571331 tid=2571331] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571329 tid=2571329] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571335 tid=2571335] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571333 tid=2571333] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:686 [pid=2571332 tid=2571332] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:791 [pid=2571332 tid=2571332] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:791 [pid=2571332 tid=2571332] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:791 [pid=2571332 tid=2571332] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:791 [pid=2571328 tid=2571328] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:791 [pid=2571328 tid=2571328] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:791 [pid=2571328 tid=2571328] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:791 [pid=2571334 tid=2571334] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:791 [pid=2571334 tid=2571334] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:791 [pid=2571334 tid=2571334] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:791 [pid=2571330 tid=2571330] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:791 [pid=2571330 tid=2571330] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:791 [pid=2571330 tid=2571330] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:791 [pid=2571335 tid=2571335] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:791 [pid=2571335 tid=2571335] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:792 [pid=2571335 tid=2571335] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:792 [pid=2571329 tid=2571329] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:792 [pid=2571329 tid=2571329] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:792 [pid=2571329 tid=2571329] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:801 [pid=2571333 tid=2571333] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:801 [pid=2571333 tid=2571333] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:801 [pid=2571333 tid=2571333] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:06:57:802 [pid=2571331 tid=2571331] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:06:57:802 [pid=2571331 tid=2571331] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:06:57:802 [pid=2571331 tid=2571331] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:352 [pid=2571330 tid=2571330] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:352 [pid=2571330 tid=2571330] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:352 [pid=2571330 tid=2571330] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:353 [pid=2571328 tid=2571328] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:353 [pid=2571328 tid=2571328] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:353 [pid=2571328 tid=2571328] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:353 [pid=2571332 tid=2571332] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:353 [pid=2571332 tid=2571332] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:353 [pid=2571332 tid=2571332] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:353 [pid=2571334 tid=2571334] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:353 [pid=2571334 tid=2571334] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:353 [pid=2571334 tid=2571334] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:363 [pid=2571335 tid=2571335] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:363 [pid=2571335 tid=2571335] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:363 [pid=2571335 tid=2571335] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:363 [pid=2571329 tid=2571329] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:364 [pid=2571329 tid=2571329] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:364 [pid=2571329 tid=2571329] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:375 [pid=2571331 tid=2571331] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:375 [pid=2571331 tid=2571331] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:375 [pid=2571331 tid=2571331] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:07:01:375 [pid=2571333 tid=2571333] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:07:01:376 [pid=2571333 tid=2571333] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:07:01:376 [pid=2571333 tid=2571333] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:154 [pid=2577694 tid=2577694] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:154 [pid=2577697 tid=2577697] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:154 [pid=2577696 tid=2577696] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:154 [pid=2577691 tid=2577691] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:155 [pid=2577690 tid=2577690] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:156 [pid=2577693 tid=2577693] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:156 [pid=2577695 tid=2577695] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:156 [pid=2577692 tid=2577692] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:174 [pid=2577694 tid=2577694] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:174 [pid=2577697 tid=2577697] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577696 tid=2577696] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577691 tid=2577691] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577690 tid=2577690] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577693 tid=2577693] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577695 tid=2577695] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577692 tid=2577692] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:175 [pid=2577694 tid=2577694] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577697 tid=2577697] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577696 tid=2577696] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577691 tid=2577691] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577690 tid=2577690] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577693 tid=2577693] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577695 tid=2577695] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:175 [pid=2577692 tid=2577692] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:371 [pid=2577692 tid=2577692] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:371 [pid=2577692 tid=2577692] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:371 [pid=2577692 tid=2577692] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:372 [pid=2577695 tid=2577695] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:372 [pid=2577695 tid=2577695] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:372 [pid=2577695 tid=2577695] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:373 [pid=2577690 tid=2577690] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:373 [pid=2577693 tid=2577693] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:373 [pid=2577690 tid=2577690] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:373 [pid=2577693 tid=2577693] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:373 [pid=2577690 tid=2577690] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:373 [pid=2577693 tid=2577693] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:383 [pid=2577691 tid=2577691] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:383 [pid=2577691 tid=2577691] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:383 [pid=2577691 tid=2577691] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:383 [pid=2577697 tid=2577697] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:383 [pid=2577697 tid=2577697] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:384 [pid=2577697 tid=2577697] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:384 [pid=2577694 tid=2577694] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:384 [pid=2577694 tid=2577694] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:384 [pid=2577694 tid=2577694] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:42:384 [pid=2577696 tid=2577696] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:42:384 [pid=2577696 tid=2577696] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:42:384 [pid=2577696 tid=2577696] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:860 [pid=2577690 tid=2577690] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:860 [pid=2577690 tid=2577690] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:860 [pid=2577690 tid=2577690] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:860 [pid=2577693 tid=2577693] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:860 [pid=2577693 tid=2577693] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:860 [pid=2577693 tid=2577693] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:866 [pid=2577691 tid=2577691] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:866 [pid=2577691 tid=2577691] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:866 [pid=2577697 tid=2577697] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:866 [pid=2577691 tid=2577691] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:866 [pid=2577697 tid=2577697] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:866 [pid=2577697 tid=2577697] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:866 [pid=2577695 tid=2577695] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:866 [pid=2577695 tid=2577695] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:866 [pid=2577695 tid=2577695] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:866 [pid=2577694 tid=2577694] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:866 [pid=2577694 tid=2577694] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:866 [pid=2577694 tid=2577694] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:872 [pid=2577696 tid=2577696] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:873 [pid=2577696 tid=2577696] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:873 [pid=2577696 tid=2577696] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:18:43:873 [pid=2577692 tid=2577692] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:18:43:873 [pid=2577692 tid=2577692] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:18:43:873 [pid=2577692 tid=2577692] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:987 [pid=67085 tid=67085] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67081 tid=67081] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67077 tid=67077] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67079 tid=67079] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67078 tid=67078] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67086 tid=67086] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67082 tid=67082] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:987 [pid=67080 tid=67080] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:42:988 [pid=67085 tid=67085] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67081 tid=67081] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67077 tid=67077] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67079 tid=67079] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67078 tid=67078] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67086 tid=67086] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67082 tid=67082] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67080 tid=67080] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:42:988 [pid=67085 tid=67085] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67081 tid=67081] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67077 tid=67077] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67079 tid=67079] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67078 tid=67078] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67086 tid=67086] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67082 tid=67082] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:42:988 [pid=67080 tid=67080] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:134 [pid=67079 tid=67079] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:135 [pid=67077 tid=67077] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:135 [pid=67079 tid=67079] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:135 [pid=67077 tid=67077] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:135 [pid=67079 tid=67079] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:135 [pid=67077 tid=67077] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:135 [pid=67081 tid=67081] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:135 [pid=67081 tid=67081] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:135 [pid=67081 tid=67081] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:135 [pid=67085 tid=67085] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:135 [pid=67085 tid=67085] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:135 [pid=67085 tid=67085] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:135 [pid=67086 tid=67086] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:135 [pid=67086 tid=67086] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:135 [pid=67086 tid=67086] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:135 [pid=67078 tid=67078] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:135 [pid=67078 tid=67078] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:136 [pid=67078 tid=67078] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:136 [pid=67082 tid=67082] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:136 [pid=67082 tid=67082] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:136 [pid=67082 tid=67082] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:136 [pid=67080 tid=67080] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:136 [pid=67080 tid=67080] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:136 [pid=67080 tid=67080] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:923 [pid=67085 tid=67085] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:923 [pid=67085 tid=67085] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:923 [pid=67085 tid=67085] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:923 [pid=67081 tid=67081] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:923 [pid=67081 tid=67081] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:923 [pid=67081 tid=67081] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:923 [pid=67079 tid=67079] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:923 [pid=67079 tid=67079] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:923 [pid=67079 tid=67079] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:923 [pid=67077 tid=67077] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:923 [pid=67077 tid=67077] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:923 [pid=67077 tid=67077] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:924 [pid=67078 tid=67078] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:924 [pid=67086 tid=67086] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:924 [pid=67078 tid=67078] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:924 [pid=67086 tid=67086] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:924 [pid=67078 tid=67078] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:924 [pid=67086 tid=67086] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:924 [pid=67080 tid=67080] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:924 [pid=67080 tid=67080] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:924 [pid=67080 tid=67080] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:26:43:924 [pid=67082 tid=67082] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:26:43:924 [pid=67082 tid=67082] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:26:43:924 [pid=67082 tid=67082] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:11 [pid=1070459 tid=1070459] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070462 tid=1070462] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070463 tid=1070463] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070460 tid=1070460] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070466 tid=1070466] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070461 tid=1070461] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070464 tid=1070464] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:11 [pid=1070465 tid=1070465] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:80 [pid=1070459 tid=1070459] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:80 [pid=1070462 tid=1070462] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070463 tid=1070463] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070460 tid=1070460] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070466 tid=1070466] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070461 tid=1070461] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070464 tid=1070464] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070465 tid=1070465] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:81 [pid=1070459 tid=1070459] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070462 tid=1070462] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070463 tid=1070463] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070460 tid=1070460] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070466 tid=1070466] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070461 tid=1070461] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070464 tid=1070464] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:81 [pid=1070465 tid=1070465] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:749 [pid=1070459 tid=1070459] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:749 [pid=1070459 tid=1070459] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:749 [pid=1070459 tid=1070459] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:750 [pid=1070466 tid=1070466] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:750 [pid=1070466 tid=1070466] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:750 [pid=1070466 tid=1070466] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:761 [pid=1070461 tid=1070461] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:762 [pid=1070461 tid=1070461] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:762 [pid=1070461 tid=1070461] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:763 [pid=1070465 tid=1070465] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:763 [pid=1070465 tid=1070465] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:764 [pid=1070465 tid=1070465] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:775 [pid=1070464 tid=1070464] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:776 [pid=1070464 tid=1070464] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:776 [pid=1070464 tid=1070464] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:778 [pid=1070462 tid=1070462] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:778 [pid=1070462 tid=1070462] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:778 [pid=1070462 tid=1070462] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:779 [pid=1070460 tid=1070460] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:780 [pid=1070460 tid=1070460] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:780 [pid=1070460 tid=1070460] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 20:50:05:785 [pid=1070463 tid=1070463] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 20:50:05:786 [pid=1070463 tid=1070463] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 20:50:05:786 [pid=1070463 tid=1070463] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:574 [pid=1070460 tid=1070460] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070462 tid=1070462] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070464 tid=1070464] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070466 tid=1070466] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070465 tid=1070465] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070461 tid=1070461] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070463 tid=1070463] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:574 [pid=1070459 tid=1070459] ERROR  cufio-cuda:140 unable to load,  libcuda.so.1 
+
+ 23-08-2025 21:11:07:590 [pid=1070460 tid=1070460] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:590 [pid=1070462 tid=1070462] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070464 tid=1070464] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070466 tid=1070466] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070465 tid=1070465] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070461 tid=1070461] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070463 tid=1070463] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070459 tid=1070459] ERROR  cufio:475 missing cuda symbols while dynamic loading
+ 23-08-2025 21:11:07:591 [pid=1070460 tid=1070460] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070462 tid=1070462] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070464 tid=1070464] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070466 tid=1070466] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070465 tid=1070465] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070461 tid=1070461] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070463 tid=1070463] ERROR  cufio:587 cuFile initialization failed
+ 23-08-2025 21:11:07:591 [pid=1070459 tid=1070459] ERROR  cufio:587 cuFile initialization failed
